@@ -1,0 +1,19 @@
+---
+title: "Featured Projects"
+---
+
+### 1. Upward Economic Mobility & Infrastructure Modeling
+**Tools:** Python (`pandas`, `scikit-learn`, `statsmodels`), Quarto  
+
+Evaluated how local infrastructure and socioeconomic factors drive upward economic mobility using econometric regression and machine learning models.
+
+* [Read Full Analysis & Code →](mobility.qmd)
+
+---
+
+### 2. Federal Homelessness Resource Mismatch Diagnostic
+**Tools:** Tableau Desktop, Public Policy & Federal Datasets  
+
+Built an interactive multi-datasource diagnostic dashboard identifying geographic mismatches between federal homelessness funding and regional need.
+
+* [Explore Interactive Dashboard on Tableau Public →](https://public.tableau.com/app/profile/will.dapper/viz/HUDPolicyDiagnosticDashboard2022-2024/EarlierCategorizations)

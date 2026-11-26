@@ -1,0 +1,17 @@
+---
+title: "Upward Economic Mobility & Infrastructure Modeling"
+subtitle: "Econometric & Machine Learning Analysis"
+---
+
+### Overview
+Evaluated how local infrastructure and socioeconomic factors influence upward economic mobility across U.S. counties using econometric regression (`statsmodels`) and machine learning (`scikit-learn`) models in Python.
+
+### Project Deliverables
+* [View 6-Slide Executive Summary (PDF)](https://github.com/williamdapper/economic-mobility-modeling/blob/main/mobility_slides.pdf)
+* [Read Full Technical Report (PDF)](https://github.com/williamdapper/economic-mobility-modeling/blob/main/mobility_report.pdf)
+* [Inspect Source Quarto & Python Code (.qmd)](https://github.com/williamdapper/economic-mobility-modeling/blob/main/mobility_analysis.qmd)
+
+### Key Methodology & Findings
+* **Data Engineering:** Cleaned and merged multi-source county-level infrastructure and mobility datasets using `pandas`.
+* **Econometric Modeling:** Estimated baseline and controlled OLS specifications in `statsmodels` to isolate infrastructure effects.
+* **Predictive Modeling:** Benchmarked regularized regression and tree-based models in `scikit-learn` to validate out-of-sample predictive power.

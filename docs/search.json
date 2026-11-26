@@ -1,0 +1,23 @@
+[
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Featured Projects",
+    "section": "",
+    "text": "1. Upward Economic Mobility & Infrastructure Modeling\nTools: Python (pandas, scikit-learn, statsmodels), Quarto\nEvaluated how local infrastructure and socioeconomic factors drive upward economic mobility using econometric regression and machine learning models.\n\nRead Full Analysis & Code →\n\n\n\n\n2. Federal Homelessness Resource Mismatch Diagnostic\nTools: Tableau Desktop, Public Policy & Federal Datasets\nBuilt an interactive multi-datasource diagnostic dashboard identifying geographic mismatches between federal homelessness funding and regional need.\n\nExplore Interactive Dashboard on Tableau Public →"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "William Dapper",
+    "section": "",
+    "text": "Economics & Data Analytics undergraduate at Utah State University (4.0 institutional GPA, graduating Summer 2027) focused on Economic Policy, Empirical Research, Data Analytics, and Risk Modeling.\nCertified in Tableau Desktop Foundations and Microsoft Excel Associate, with hands-on experience building econometric and machine learning models in Python (pandas, scikit-learn, statsmodels) and interactive policy dashboards.\nView My Featured Projects →"
+  },
+  {
+    "objectID": "mobility.html",
+    "href": "mobility.html",
+    "title": "Upward Economic Mobility & Infrastructure Modeling",
+    "section": "",
+    "text": "Overview\nEvaluated how local infrastructure and socioeconomic factors influence upward economic mobility across U.S. counties using econometric regression (statsmodels) and machine learning (scikit-learn) models in Python.\n\n\nProject Deliverables\n\nView 6-Slide Executive Summary (PDF)\nRead Full Technical Report (PDF)\nInspect Source Quarto & Python Code (.qmd)\n\n\n\nKey Methodology & Findings\n\nData Engineering: Cleaned and merged multi-source county-level infrastructure and mobility datasets using pandas.\nEconometric Modeling: Estimated baseline and controlled OLS specifications in statsmodels to isolate infrastructure effects.\nPredictive Modeling: Benchmarked regularized regression and tree-based models in scikit-learn to validate out-of-sample predictive power."
+  }
+]

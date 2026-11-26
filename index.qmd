@@ -1,0 +1,22 @@
+---
+title: "William Dapper"
+subtitle: "Economics & Data Analytics | Utah State University"
+about:
+  template: jolla
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/william-dapper-econ-analytics/
+    - icon: github
+      text: GitHub
+      href: https://github.com/williamdapper/economic-mobility-modeling
+    - icon: bar-chart
+      text: Tableau Public
+      href: https://public.tableau.com/app/profile/will.dapper/vizzes
+---
+
+Economics & Data Analytics undergraduate at Utah State University (4.0 institutional GPA, graduating Summer 2027) focused on **Economic Policy, Empirical Research, Data Analytics, and Risk Modeling**.
+
+Certified in **Tableau Desktop Foundations** and **Microsoft Excel Associate**, with hands-on experience building econometric and machine learning models in Python (`pandas`, `scikit-learn`, `statsmodels`) and interactive policy dashboards.
+
+[View My Featured Projects →](projects.qmd)
