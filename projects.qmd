@@ -17,3 +17,13 @@ Evaluated how local infrastructure and socioeconomic factors drive upward econom
 Built an interactive multi-datasource diagnostic dashboard identifying geographic mismatches between federal homelessness funding and regional need.
 
 * [Explore Interactive Dashboard on Tableau Public →](https://public.tableau.com/app/profile/will.dapper/viz/HUDPolicyDiagnosticDashboard2022-2024/EarlierCategorizations)
+
+
+---
+
+### 3. CAPM & Fama-French 3-Factor Asset Pricing Analysis
+**Tools:** Stata (Robust OLS), Python (`yfinance`, `pandas`), Excel  
+
+Estimated CAPM and Fama-French 3-factor regressions across 60 months of equity returns (2014–2018) for 10 major S&P 500 stocks using Ken French market, size (`SMB`), and value (`HML`) factor data. Evaluated excess alpha and systematic risk (`beta`) across cyclical and defensive sectors, demonstrating how size and value premiums explain apparent CAPM abnormal returns.
+
+* [Read Full Analysis & Stata/Python Code (PDF) →](capm_fama_french.pdf)
