@@ -11,10 +11,10 @@ Evaluated how local infrastructure and socioeconomic factors drive upward econom
 
 ---
 
-### 2. Federal Homelessness Resource Mismatch Diagnostic
-**Tools:** Tableau Desktop, Public Policy & Federal Datasets  
+### 2. Federal Homelessness Resource Mismatch Diagnostic 
+**Tools:** Tableau Desktop (Multi-Source Unions), Microsoft Excel (Data Wrangling & Standardization), Federal HUD Datasets  
 
-Built an interactive multi-datasource diagnostic dashboard identifying geographic mismatches between federal homelessness funding and regional need.
+Cleaned, standardized schemas, and aligned state-level variables across multi-year federal HUD files in Excel before unioning the datasets in Tableau to build an interactive diagnostic dashboard identifying geographic mismatches between homelessness funding and regional need.
 
 * [Explore Interactive Dashboard on Tableau Public →](https://public.tableau.com/app/profile/will.dapper/viz/HUDPolicyDiagnosticDashboard2022-2024/EarlierCategorizations)
 * [Read 1-Page Executive Policy Brief (PDF) →](HUD_Executive_Summary.pdf)
