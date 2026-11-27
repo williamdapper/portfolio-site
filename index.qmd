@@ -3,6 +3,8 @@ title: "William Dapper"
 subtitle: "Economics & Data Analytics | Utah State University"
 about:
   template: jolla
+  image: profile.jpg
+  image-width: 12em
   links:
     - icon: linkedin
       text: LinkedIn
