@@ -5,7 +5,11 @@ project:
   - "*.pdf"
 
 website:
-  title: "William Dapper | Econ & Data Analytics"
+  title: "William Dapper | Economics & Data Analytics Portfolio"
+  site-url: "https://williamdapper.github.io/portfolio-site/"
+  open-graph: true
+  image: profile.jpg
+  description: "Economics & Data Analytics portfolio featuring Python econometric & machine learning models, Stata asset pricing analysis, and Tableau policy dashboards."
   navbar:
     left:
       - href: index.qmd
