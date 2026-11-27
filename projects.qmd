@@ -3,9 +3,9 @@ title: "Featured Projects"
 ---
 
 ### 1. Upward Economic Mobility & Infrastructure Modeling
-**Tools:** Python (`pandas`, `scikit-learn`, `statsmodels`), Quarto  
+**Tools:** Python (`pandas`, `scikit-learn`, `statsmodels`, `mlxtend`), Quarto  
 
-Evaluated how local infrastructure and socioeconomic factors drive upward economic mobility using econometric regression and machine learning models.
+Evaluated structural drivers of upward economic mobility across 572 U.S. commuting zones using OLS econometric regressions, Johnson-Neyman interaction analysis, Sequential Feature Selection (SFS), and LASSO regularization.
 
 * [Read Full Analysis & Code →](mobility.qmd)
 

@@ -12,6 +12,8 @@ Evaluated how local infrastructure and socioeconomic factors influence upward ec
 * [Inspect Source Quarto & Python Code (.qmd)](https://github.com/williamdapper/economic-mobility-modeling/blob/main/mobility_analysis.qmd)
 
 ### Key Methodology & Findings
-* **Data Engineering:** Cleaned and merged multi-source county-level infrastructure and mobility datasets using `pandas`.
-* **Econometric Modeling:** Estimated baseline and controlled OLS specifications in `statsmodels` to isolate infrastructure effects.
-* **Predictive Modeling:** Benchmarked regularized regression and tree-based models in `scikit-learn` to validate out-of-sample predictive power.
+* **Data Curation & Pipeline Engineering:** Audited and engineered a cross-sectional econometric and machine learning pipeline across 572 U.S. commuting zones using combined Harvard Opportunity Atlas outcomes and County Health Rankings data in `pandas`.
+* **Econometric & Interaction Modeling:** Estimated baseline and controlled OLS specifications in `statsmodels`—evaluating multicollinearity (VIF), nested ANOVA comparisons, and interaction terms via Johnson-Neyman threshold analysis to pinpoint inflection points for municipal policy.
+* **Variable Selection & Regularization:** Executed Best Subsets (`mlxtend`), Sequential Feature Selection (SFS), LASSO, Elastic Net, and Group LASSO (`scikit-learn`, `skglm`) with cross-validation to build a dual-tier predictive framework isolating structural mobility drivers.
+
+

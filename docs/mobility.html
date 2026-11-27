@@ -169,9 +169,9 @@ ul.task-list li input[type="checkbox"] {
 <section id="key-methodology-findings" class="level3">
 <h3 class="anchored" data-anchor-id="key-methodology-findings">Key Methodology &amp; Findings</h3>
 <ul>
-<li><strong>Data Engineering:</strong> Cleaned and merged multi-source county-level infrastructure and mobility datasets using <code>pandas</code>.</li>
-<li><strong>Econometric Modeling:</strong> Estimated baseline and controlled OLS specifications in <code>statsmodels</code> to isolate infrastructure effects.</li>
-<li><strong>Predictive Modeling:</strong> Benchmarked regularized regression and tree-based models in <code>scikit-learn</code> to validate out-of-sample predictive power.</li>
+<li><strong>Data Curation &amp; Pipeline Engineering:</strong> Audited and engineered a cross-sectional econometric and machine learning pipeline across 572 U.S. commuting zones using combined Harvard Opportunity Atlas outcomes and County Health Rankings data in <code>pandas</code>.</li>
+<li><strong>Econometric &amp; Interaction Modeling:</strong> Estimated baseline and controlled OLS specifications in <code>statsmodels</code>—evaluating multicollinearity (VIF), nested ANOVA comparisons, and interaction terms via Johnson-Neyman threshold analysis to pinpoint inflection points for municipal policy.</li>
+<li><strong>Variable Selection &amp; Regularization:</strong> Executed Best Subsets (<code>mlxtend</code>), Sequential Feature Selection (SFS), LASSO, Elastic Net, and Group LASSO (<code>scikit-learn</code>, <code>skglm</code>) with cross-validation to build a dual-tier predictive framework isolating structural mobility drivers.</li>
 </ul>
 
 
