@@ -17,7 +17,7 @@ Evaluated how local infrastructure and socioeconomic factors drive upward econom
 Built an interactive multi-datasource diagnostic dashboard identifying geographic mismatches between federal homelessness funding and regional need.
 
 * [Explore Interactive Dashboard on Tableau Public →](https://public.tableau.com/app/profile/will.dapper/viz/HUDPolicyDiagnosticDashboard2022-2024/EarlierCategorizations)
-
+* [Read 1-Page Executive Policy Brief (PDF) →](HUD_Executive_Summary.pdf)
 
 ---
 
