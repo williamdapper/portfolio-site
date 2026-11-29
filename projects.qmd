@@ -27,3 +27,12 @@ Cleaned, standardized schemas, and aligned state-level variables across multi-ye
 Estimated CAPM and Fama-French 3-factor regressions across 60 months of equity returns (2014–2018) for 10 major S&P 500 stocks using Ken French market, size (`SMB`), and value (`HML`) factor data. Evaluated excess alpha and systematic risk (`beta`) across cyclical and defensive sectors, demonstrating how size and value premiums explain apparent CAPM abnormal returns.
 
 * [Read Full Analysis & Stata/Python Code (PDF) →](CAPA_Fama_French.pdf)
+
+---
+
+### 4. Algorithmic Equity Trading Simulation Pipeline (SMA & Mean Reversion)
+**Tools:** Python (`.ipynb`, `json`, File I/O), Quantitative Backtesting & Performance Analytics  
+
+Engineered a modular Python backtesting engine to simulate and compare rule-based **4-day Simple Moving Average (SMA)** and **5-day Mean Reversion** (`±2%` threshold) trading strategies across multiple publicly traded equities. Automated rolling-window signal generation, position state tracking (`bought` flags, entry/exit realizations, and cumulative percentage returns), and structured `results.json` serialization across batch ticker datasets.
+
+* [View Jupyter Notebook & `results.json` on GitHub →](https://github.com/williamdapper/algorithmic-trading-backtester)

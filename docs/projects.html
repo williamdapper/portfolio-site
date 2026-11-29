@@ -128,6 +128,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#upward-economic-mobility-infrastructure-modeling" id="toc-upward-economic-mobility-infrastructure-modeling" class="nav-link active" data-scroll-target="#upward-economic-mobility-infrastructure-modeling">1. Upward Economic Mobility &amp; Infrastructure Modeling</a></li>
   <li><a href="#federal-homelessness-resource-mismatch-diagnostic" id="toc-federal-homelessness-resource-mismatch-diagnostic" class="nav-link" data-scroll-target="#federal-homelessness-resource-mismatch-diagnostic">2. Federal Homelessness Resource Mismatch Diagnostic</a></li>
   <li><a href="#capm-fama-french-3-factor-asset-pricing-analysis" id="toc-capm-fama-french-3-factor-asset-pricing-analysis" class="nav-link" data-scroll-target="#capm-fama-french-3-factor-asset-pricing-analysis">3. CAPM &amp; Fama-French 3-Factor Asset Pricing Analysis</a></li>
+  <li><a href="#algorithmic-equity-trading-simulation-pipeline-sma-mean-reversion" id="toc-algorithmic-equity-trading-simulation-pipeline-sma-mean-reversion" class="nav-link" data-scroll-target="#algorithmic-equity-trading-simulation-pipeline-sma-mean-reversion">4. Algorithmic Equity Trading Simulation Pipeline (SMA &amp; Mean Reversion)</a></li>
   </ul>
 </nav>
     </div>
@@ -178,6 +179,15 @@ ul.task-list li input[type="checkbox"] {
 <p>Estimated CAPM and Fama-French 3-factor regressions across 60 months of equity returns (2014–2018) for 10 major S&amp;P 500 stocks using Ken French market, size (<code>SMB</code>), and value (<code>HML</code>) factor data. Evaluated excess alpha and systematic risk (<code>beta</code>) across cyclical and defensive sectors, demonstrating how size and value premiums explain apparent CAPM abnormal returns.</p>
 <ul>
 <li><a href="CAPA_Fama_French.pdf">Read Full Analysis &amp; Stata/Python Code (PDF) →</a></li>
+</ul>
+<hr>
+</section>
+<section id="algorithmic-equity-trading-simulation-pipeline-sma-mean-reversion" class="level3">
+<h3 class="anchored" data-anchor-id="algorithmic-equity-trading-simulation-pipeline-sma-mean-reversion">4. Algorithmic Equity Trading Simulation Pipeline (SMA &amp; Mean Reversion)</h3>
+<p><strong>Tools:</strong> Python (<code>.ipynb</code>, <code>json</code>, File I/O), Quantitative Backtesting &amp; Performance Analytics</p>
+<p>Engineered a modular Python backtesting engine to simulate and compare rule-based <strong>4-day Simple Moving Average (SMA)</strong> and <strong>5-day Mean Reversion</strong> (<code>±2%</code> threshold) trading strategies across multiple publicly traded equities. Automated rolling-window signal generation, position state tracking (<code>bought</code> flags, entry/exit realizations, and cumulative percentage returns), and structured <code>results.json</code> serialization across batch ticker datasets.</p>
+<ul>
+<li><a href="https://github.com/williamdapper/algorithmic-trading-backtester">View Jupyter Notebook &amp; <code>results.json</code> on GitHub →</a></li>
 </ul>
 
 
